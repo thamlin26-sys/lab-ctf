@@ -4,11 +4,11 @@
 
 Write after each label. For "Input tested," copy exactly what you typed in the password box. For "First flag," copy the whole `CTF{...}` message, including the braces.
 
-Input tested:
+Input tested: ' OR '1'='1
 
-Why it worked:
+Why it worked: Closing the password string with `'` and adding `OR '1'='1'` made the `WHERE` condition evaluate to true even with an incorrect password, returning a matching user row.
 
-First flag:
+First flag: CTF{single_quotes_are_a_skeleton_key}
 
 ## Admin attack
 
