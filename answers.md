@@ -15,7 +15,7 @@ First flag:
 Paste just the username on the empty line between the triple backticks.
 
 ```text
-admin 
+admin'--
 ```
 
 Why it worked: The single quote closed the username string literal after admin, and -- turned the remainder of the SQL statement (including the AND password='...' check) into a comment so SQLite logged in as admin without matching the password.
